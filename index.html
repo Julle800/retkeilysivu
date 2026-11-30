@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retkeilyn ystävät</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Retkeilyn ystävät</h1>
+    <nav>
+      <a href="#reitit">Reitit</a>
+      <a href="#varusteet">Varusteet</a>
+      <a href="#vinkit">Vinkit</a>
+      <a href="#palaute">Ehdota retkeä</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <img src="images/maisema.svg" alt="Piirretty maisema: vuoria, järvi ja aurinko">
+      <p>
+        Tervetuloa! Tällä sivulla on suosikkireittejä, varustelista
+        ja vinkkejä aloittelevalle retkeilijälle.
+      </p>
+    </section>
+
+    <section id="reitit">
+      <h2>Suosikkireitit</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Reitti</th>
+            <th>Pituus</th>
+            <th>Vaikeus</th>
+            <th>Paras vuodenaika</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sipoonkorven kierros</td>
+            <td>6 km</td>
+            <td>Helppo</td>
+            <td>Syksy</td>
+          </tr>
+          <tr>
+            <td>Nuuksion Haukkalampi</td>
+            <td>7 km</td>
+            <td>Keskitaso</td>
+            <td>Kesä</td>
+          </tr>
+          <tr>
+            <td>Repoveden kierros</td>
+            <td>12 km</td>
+            <td>Keskitaso</td>
+            <td>Kesä</td>
+          </tr>
+          <tr>
+            <td>Karhunkierros</td>
+            <td>80 km</td>
+            <td>Vaativa</td>
+            <td>Loppukesä</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="varusteet">
+      <h2>Varusteet</h2>
+
+      <h3>Päiväretken perusvarusteet</h3>
+      <ul>
+        <li>Reppu</li>
+        <li>Vettä ja eväitä</li>
+        <li>Ensiapupakkaus</li>
+        <li>Kartta ja puhelin</li>
+      </ul>
+
+      <h3>Yöretkellä lisäksi</h3>
+      <ol>
+        <li>Teltta</li>
+        <li>Makuupussi ja makuualusta</li>
+        <li>Keitin ja ruokailuvälineet</li>
+      </ol>
+
+      <h3>Mitä pakkaan mukaan?</h3>
+      <p>Paina nappia, niin saat arvotun vinkin pakkaamiseen.</p>
+      <button id="vinkkinappi" type="button">Arvo pakkausvinkki</button>
+      <p id="vinkki" class="vinkkiruutu"></p>
+    </section>
+
+    <section id="vinkit">
+      <h2>Vinkkejä aloittelijalle</h2>
+      <h3>Pukeutuminen</h3>
+      <p>Pukeudu <strong>kerroksittain</strong>. Villa lämmittää, ja sadetakki suojaa tuulelta.</p>
+      <h3>Turvallisuus</h3>
+      <p>Kerro aina jollekulle, <em>minne olet menossa</em> ja milloin palaat.</p>
+      <h4>Muista myös</h4>
+      <p>Vie roskat mukanasi pois.</p>
+    </section>
+
+    <section id="palaute">
+      <h2>Ehdota retkikohdetta</h2>
+      <form id="lomake">
+        <label for="nimi">Nimi</label>
+        <input type="text" id="nimi" name="nimi" required>
+
+        <label for="kohde">Kohde</label>
+        <input type="text" id="kohde" name="kohde" required>
+
+        <label for="taso">Vaikeustaso</label>
+        <select id="taso" name="taso">
+          <option>Helppo</option>
+          <option>Keskitaso</option>
+          <option>Vaativa</option>
+        </select>
+
+        <label for="kuvaus">Perustelu</label>
+        <textarea id="kuvaus" name="kuvaus" rows="4"></textarea>
+
+        <label class="valinta">
+          <input type="checkbox" name="yo"> Sopii yöpymiseen
+        </label>
+
+        <button type="submit">Lähetä ehdotus</button>
+      </form>
+      <p id="kiitos" class="kiitos" hidden></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Tekijä: Opettaja &middot; Harjoitussivu verkkokurssille</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

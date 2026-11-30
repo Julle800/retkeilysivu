@@ -1,0 +1,178 @@
+/* ===== Värit: muuta näitä! ===== */
+:root {
+  --tausta: #f3f7f1;
+  --teksti: #1f2d1f;
+  --paavari: #2f6b3a;      /* tumma vihreä */
+  --korostus: #e07a1f;     /* oranssi */
+  --kortti: #ffffff;
+  --reunus: #cfdccb;
+}
+
+/* ===== Perusasetukset ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  background: var(--tausta);
+  color: var(--teksti);
+}
+
+/* ===== Yläosa ===== */
+header {
+  background: var(--paavari);
+  color: white;
+  padding: 1.5rem 1rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 .5rem;
+  font-size: 2.2rem;
+}
+
+nav a {
+  color: white;
+  margin: 0 .75rem;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+  border-bottom-color: var(--korostus);
+}
+
+/* ===== Sisältö ===== */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+section {
+  background: var(--kortti);
+  border: 1px solid var(--reunus);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  color: var(--paavari);
+  border-bottom: 3px solid var(--korostus);
+  padding-bottom: .25rem;
+}
+
+h3 {
+  color: var(--korostus);
+  margin-bottom: .25rem;
+}
+
+h4 {
+  margin-bottom: .25rem;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ===== Taulukko ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: .6rem .75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--reunus);
+}
+
+th {
+  background: var(--paavari);
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background: var(--tausta);
+}
+
+tbody tr:hover {
+  background: #fff1e0;
+}
+
+/* ===== Lomake ===== */
+form {
+  display: grid;
+  gap: .5rem;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="text"],
+select,
+textarea {
+  width: 100%;
+  padding: .5rem;
+  font: inherit;
+  border: 1px solid var(--reunus);
+  border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--korostus);
+}
+
+.valinta {
+  font-weight: normal;
+}
+
+/* ===== Napit ===== */
+button {
+  padding: .6rem 1.2rem;
+  font: inherit;
+  color: white;
+  background: var(--korostus);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+form button {
+  justify-self: start;
+  margin-top: .5rem;
+}
+
+/* ===== Muut ===== */
+.vinkkiruutu {
+  margin-top: 1rem;
+  font-style: italic;
+  color: var(--paavari);
+}
+
+.kiitos {
+  padding: .75rem 1rem;
+  background: #e5f3e2;
+  border-left: 5px solid var(--paavari);
+  border-radius: 6px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: #5a6b5a;
+  font-size: .9rem;
+}
