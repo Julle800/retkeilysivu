@@ -15,7 +15,7 @@ Avaa `index.html` selaimessa tai käytä VS Coden Live Serveriä.
 
 ## Tehtävä
 
-Tee vähintään **kolme** muutosta alla olevasta listasta:
+Tee vähintään **yksi** muutos. Jos et keksi mitä teet, voit myös valita alla olevasta listasta:
 
 1. Vaihda sivun aihe omaksi harrastukseksesi (otsikot, tekstit, taulukon sisältö).
 2. Vaihda värit `style.css`:n alussa olevista muuttujista.
