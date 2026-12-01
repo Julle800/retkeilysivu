@@ -4,7 +4,9 @@ const vinkit = [
   "Laita vaihtosukat omaan pussiinsa.",
   "Ota mukaan myös otsalamppu.",
   "Pakkaa eväät helposti saataville.",
-  "Muovipussit ovat hyviä märille vaatteille."
+  "Muovipussit ovat hyviä märille vaatteille.",
+  "Pakkaa mukaan akkupankki puhelimen lataamista varten.",
+  "Ota mukaan monikäyttöinen retkiveitsi."
 ];
 
 const nappi = document.getElementById("vinkkinappi");
