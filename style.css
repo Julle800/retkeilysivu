@@ -1,11 +1,11 @@
 /* ===== Värit: muuta näitä! ===== */
 :root {
 
-  --tausta: #d8f3cb;
+  --tausta: #43ad49;
 
   --teksti: #1f2d1f;
-  --paavari: #1a3a6b;      /* tumma sininen */
-  --korostus: #325f0e;     /* oranssi */
+  --paavari: #a5c4f1;      /* tumma sininen */
+  --korostus: #0a1b66;     /* oranssi */
   --kortti: #ffffff;
   --reunus: #cfdccb;
 }
